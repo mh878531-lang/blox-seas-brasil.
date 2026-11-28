@@ -1,1 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08111f">
+  <title>Blox Seas Brasil | Loja Gamer</title>
+  <meta name="description" content="Loja gamer Blox Seas Brasil. Confira frutas permanentes e gamepasses.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">⚓</span><span>BLOX <b>SEAS</b><small>BRASIL</small></span></a>
+    <nav><a href="#produtos">Produtos</a><a href="#como-comprar">Como comprar</a></nav>
+    <button class="cart-button" id="cartButton" aria-label="Abrir carrinho">🛒 <span id="cartCount">0</span></button>
+  </header>
 
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">✦ SUA LOJA GAMER ✦</span>
+        <h1>DOMINE OS <span>SEAS.</span><br>EVOLUA SUA JORNADA.</h1>
+        <p>Frutas permanentes e gamepasses para sua aventura. Escolha seus itens e monte seu pedido.</p>
+        <a class="primary-button" href="#produtos">VER PRODUTOS <span>→</span></a>
+        <div class="hero-note"><span class="live-dot"></span> Atendimento pelo WhatsApp</div>
+      </div>
+      <div class="hero-art" aria-label="Ilustração de baú de tesouro e mar">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="treasure">🏴‍☠️<div class="chest">🧰</div><div class="gem">💎</div></div>
+        <span class="art-label">BLOX SEAS BR</span>
+      </div>
+    </section>
+
+    <section class="trust-row">
+      <div><span>⚡</span><b>Compra simples</b><small>Monte seu pedido</small></div>
+      <div><span>🎮</span><b>Itens de games</b><small>Blox Fruits e Vox Seas</small></div>
+      <div><span>💬</span><b>Suporte</b><small>Fale com a loja</small></div>
+    </section>
+
+    <section class="catalog" id="produtos">
+      <div class="section-heading">
+        <div><span class="eyebrow">CATÁLOGO</span><h2>Escolha seu <span>poder</span></h2></div>
+        <p>Preços demonstrativos: edite nomes e valores no arquivo <b>script.js</b> antes de publicar.</p>
+      </div>
+      <div class="filters">
+        <button class="filter active" data-filter="todos">Todos</button>
+        <button class="filter" data-filter="blox">Blox Fruits</button>
+        <button class="filter" data-filter="vox">Vox Seas</button>
+        <button class="filter" data-filter="fruta">Frutas perm</button>
+        <button class="filter" data-filter="gamepass">Gamepasses</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="how" id="como-comprar">
+      <span class="eyebrow">FÁCIL E RÁPIDO</span><h2>Como comprar?</h2>
+      <div class="steps">
+        <article><span>01</span><h3>Escolha seus itens</h3><p>Adicione os produtos desejados ao carrinho.</p></article>
+        <article><span>02</span><h3>Revise o pedido</h3><p>Confira os itens e o valor total.</p></article>
+        <article><span>03</span><h3>Chame no WhatsApp</h3><p>Envie o pedido para combinar pagamento e entrega.</p></article>
+      </div>
+      <p class="notice">Atenção: confirme estoque, preço, método de entrega e regras do jogo com a loja antes de pagar.</p>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">⚓</span><span>BLOX <b>SEAS</b><small>BRASIL</small></span></a><p>© 2026 Blox Seas Brasil. Loja independente, sem vínculo oficial com Roblox ou os jogos citados.</p></footer>
+
+  <div class="cart-overlay" id="cartOverlay">
+    <aside class="cart-panel">
+      <div class="cart-head"><h2>Seu carrinho</h2><button id="closeCart" aria-label="Fechar">✕</button></div>
+      <div id="cartItems" class="cart-items"><p class="empty">Seu carrinho está vazio.</p></div>
+      <div class="cart-bottom"><div class="total"><span>Total</span><b id="cartTotal">R$ 0,00</b></div><button id="checkout" class="primary-button checkout">ENVIAR PEDIDO PELO WHATSAPP →</button><small>O pedido será enviado para confirmação. Nenhum pagamento é processado neste site.</small></div>
+    </aside>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
